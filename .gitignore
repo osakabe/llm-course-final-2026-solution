@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model weights, indices, embeddings & large datasets
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.jsonl
+*.jsonl.gz
+*.parquet
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
